@@ -215,24 +215,24 @@
 
     <div class="field">
       <label>Notes (optional)</label>
-      <textarea id="f-notes" placeholder="Anything Eli should know... (ie. upcoming wedding, surgery, etc.) "></textarea>
+      <textarea id="f-notes" placeholder="Notes about requests help me plan accordingly"></textarea>
     </div>
 
     <div class="conflict-notice" id="conflict-notice">
-      ⚠ These dates overlap with a blackout period. Your request will still be submitted, but approval is unlikely. Consider choosing different dates or speaking with Eli first.
+      ⚠ These dates overlap with a blackout period. Your request will still be submitted, but approval is unlikely. Consider speaking with Eli or Julius first.
     </div>
 
     <button class="btn" id="submit-btn" onclick="submitRequest()">
       <span id="btn-label">Submit Request</span>
       <div class="spinner" id="spinner"></div>
     </button>
-    <div class="error-msg" id="error-msg">Something went wrong. Please try again or let Eli know directly.</div>
+    <div class="error-msg" id="error-msg">Something went wrong. Please try again</div>
   </div>
 
   <div class="success" id="success-view">
     <div class="check">✓</div>
     <h2>Request Submitted</h2>
-    <p>Your request has been sent. Eli will review it and follow up with you directly.</p>
+    <p>Your request has been sent</p>
     <p class="another" onclick="resetForm()">Submit another request</p>
   </div>
 </div>
